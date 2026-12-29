@@ -1,0 +1,24 @@
+{
+  "title": "Crim-Free Global Sharp Scaled Robin Theorem under the Riemann Hypothesis for n > M with Lean 4 Algebraic Core and 384-Bit Arb Certificates",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Self-contained proof, Lean 4.36.0 algebraic core, and 384-bit python-flint Arb verification certificates establishing that under the Riemann Hypothesis the sharp scaled Robin inequality alpha(n) >= A holds for every integer n > M = 35468006523084668025340848000 (OEIS A004490(30)), with unique equality at B = A004490(46) = 8201519488959040182625924708238885435575055666675808000 (A = alpha(B) = 0.729948574828852493480938055864979930736369...). Relying exclusively on published classical results and bundled finite computations (without depending on Crim https://hexagonmath.org/2611.00182v1), the analytic proof certifies a signed remainder cost Q(t) = 5.43120799... < 5.44 for 21 <= t <= 19 log 10 and Q(t) = -6.47743274... < 0 for t > 19 log 10, combined with 2,048 disjoint Hardy-Z zero brackets, Backlund zero count 2,048, 1,262 dyadic cells (205,288 pair evaluations, weakest cell 0.73090767 > 0.7301), and monotone tail D(40) = 0.73330802. The unconditional finite colossally abundant bridge (45,243 nodes overlapping e^21 by 81,192,589.76 in log N) is closed via 45,238 left supports, 2 right supports, 2 equality-adjacent edges, 5,738 strictly interleaved higher-power transitions, and the first-gap proof on M < n < 67M (minimum ordinary slack > 3.9471e-8). Includes independent verification of the Buthe [1427, 10^19] domain repair, crediting teorth/IEANTN Issue #283 (Nov 27, 2026) for prior disclosure of the x = 1426.9 counterexample to Buthe v2 eq. (1.6). ScaledRobin.lean formalizes the algebraic deficit identities, derivative bounds, strict concavity, and abstract supporting-line transfer (18 theorems and 12 auxiliary lemmas in Lean 4.36.0 using strictly propext, Classical.choice, and Quot.sound), while the explicit formula, 384-bit Arb certificates, and finite CA chain support bridge are verified outside Lean.",
+  "keywords": [
+    "Riemann Hypothesis",
+    "Robin inequality",
+    "colossally abundant numbers",
+    "sum of divisors",
+    "explicit formula",
+    "Lean 4",
+    "Mathlib",
+    "Arb ball arithmetic",
+    "python-flint",
+    "analytic number theory"
+  ]
+}

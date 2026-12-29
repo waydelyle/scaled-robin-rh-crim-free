@@ -1,0 +1,10 @@
+.lake/
+__pycache__/
+*.pyc
+.DS_Store
+*.olean
+*.ilean
+*.o
+.venv/
+primeblocks
+sieve_products
